@@ -5,3 +5,6 @@
 	autocrlf = input
 [include]
 	path = ~/.gitconfig-personal
+[user]
+	name = Marius Brauterfallet
+	email = 84996611+marius-brauterfallet@users.noreply.github.com
