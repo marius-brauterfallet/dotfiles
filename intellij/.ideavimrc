@@ -1,4 +1,5 @@
 let mapleader = " "
+set clipboard+=unnamedplus
 
 nmap <leader>rr <Action>(Run)
 nmap <leader>rd <Action>(Debug)
