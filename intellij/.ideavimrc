@@ -6,3 +6,5 @@ nmap <leader>rs <Action>(Stop)
 nmap <leader>rc <Action>(ChooseRunConfiguration)
 nmap <leader>ra <Action>(android.deploy.ApplyChanges)
 nmap <leader>rA <Action>(android.deploy.CodeSwap)
+
+set relativenumber number
