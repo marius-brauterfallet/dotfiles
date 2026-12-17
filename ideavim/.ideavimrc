@@ -9,4 +9,10 @@ nmap <leader>rt <Action>(DeviceAndSnapshotComboBox)
 nmap <leader>ra <Action>(android.deploy.ApplyChanges)
 nmap <leader>rA <Action>(android.deploy.CodeSwap)
 
+nmap <leader>cf <Action>(ReformatCode)
+nmap <leader>co <Action>(OptimizeImports)
+nmap <leader>ca <Action>(ShowIntentionActions)
+nmap <leader>cr <Action>(RenameElement)
+nmap <leader>vs :source ~/.ideavimrc<CR>
+
 set relativenumber number
